@@ -96,6 +96,33 @@ body {
     justify-content: center;
 }
 
+#gallery {
+    background-color: pink;
+    border: double hotpink 1rem;
+    flex-direction: column;
+    text-align: center;
+}
+
+#gallery section {
+    position: relative;
+}
+
+#gallery img {
+    width: 100%;
+    display: flex;
+}
+
+#gallery a {
+    position: absolute;
+    display: block;
+    width: 4rem;
+    height: 4rem;
+    left: 40%;
+    top: 20%;
+    z-index: 1;
+    cursor: pointer;
+}
+
 #buttons a {
     display: flex;
 }
