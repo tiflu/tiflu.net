@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    background-color: royalblue;
+    font-family: Calibri, sans-serif;
+}
+
+#avatars {
+    background-color: palegoldenrod;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+#avatars section {
+    animation: scroll 20s infinite linear;
+    background-color: lightskyblue;
+    padding: 0.5rem;
+    display: flex;
+    gap: 0.2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#avatars img {
+    height: 10rem;
+    width: fit-content;
+}
