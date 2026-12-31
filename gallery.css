@@ -4,17 +4,42 @@ body {
     font-family: Calibri, sans-serif;
 }
 
-#avatars {
-    background-color: palegoldenrod;
+#art {
     display: flex;
+    flex-direction: column;
     gap: 1rem;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem 0;
 }
 
-#avatars section {
-    animation: scroll 20s infinite linear;
+#art > div {
+    padding: 1rem;
+    text-align: center;
+}
+
+#tubers {
+    background-color: palegoldenrod;
+}
+
+#fanart {
+    background-color: #eae;
+}
+
+#fanart img {
+    height: 15rem;
+}
+
+.gallery {
+    display: flex;
+    gap: 1rem;
+    width: fit-content;
+    max-width: 100%;
+    /*justify-content: center;*/
+    align-items: center;
+    padding: 1rem 0;
+    margin: 0 auto;
+    overflow-x: scroll;
+}
+
+.gallery section {
     background-color: lightskyblue;
     padding: 0.5rem;
     display: flex;
@@ -24,7 +49,28 @@ body {
     align-items: center;
 }
 
-#avatars img {
+.gallery img {
     height: 10rem;
     width: fit-content;
+}
+
+footer {
+    position: fixed;
+    width: 100%;
+    background-color: inherit;
+    bottom: 0;
+    color: white;
+    text-align: center;
+}
+
+footer a {
+    color: #bf94e4
+}
+
+body > a {
+    color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
 }
