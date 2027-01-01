@@ -96,6 +96,10 @@ body {
     justify-content: center;
 }
 
+#buttons a {
+    display: flex;
+}
+
 #gallery {
     background-color: pink;
     border: double hotpink 1rem;
@@ -123,8 +127,19 @@ body {
     cursor: pointer;
 }
 
-#buttons a {
-    display: flex;
+#projects {
+    background-color: #fd9;
+    border: double #ca8 1rem;
+    flex-direction: column;
+}
+
+#projects h2 {
+    text-align: center;
+    margin: 0;
+}
+
+#projects p {
+    text-align: center;
 }
 
 h1, h2, h3, h4, h5, h6 {
